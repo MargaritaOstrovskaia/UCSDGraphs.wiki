@@ -1,0 +1,6 @@
+![](https://github.com/MargaritaOstrovskaia/UCSDGraphs/blob/master/instructions/screenshots/api%201.png)
+![](https://github.com/MargaritaOstrovskaia/UCSDGraphs/blob/master/instructions/screenshots/api%202.png)
+![](https://github.com/MargaritaOstrovskaia/UCSDGraphs/blob/master/instructions/screenshots/api%203.png)
+![](https://github.com/MargaritaOstrovskaia/UCSDGraphs/blob/master/instructions/screenshots/api%204.png)
+![](https://github.com/MargaritaOstrovskaia/UCSDGraphs/blob/master/instructions/screenshots/api%205.png)
+![](https://github.com/MargaritaOstrovskaia/UCSDGraphs/blob/master/instructions/screenshots/api%206.png)
